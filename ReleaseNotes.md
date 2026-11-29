@@ -8,6 +8,12 @@ Find out what has changed in the Stable and Early Access versions.
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
 * New: when a run fails, Xackup checks the Xen server connection, SSH and the backup destination, and the run log page shows what it found.
+* Fix: a VM filter that cannot be understood (such as nam=web or name=) selected every VM. The job now fails and says why. Spaces around the parts of a filter are allowed.
+* Fix: before and after tasks that fail or time out now show in the job log, and a task that times out is stopped. The result of the job is not changed.
+* Fix: a migration or replication that cannot sign in to its destination now says so in the diagnosis.
+* Fix: the support file now masks a password written as unzip -p -P password.
+* Legacy de-duplication needs Windows. On Linux and Synology the log now says so: use Differential instead.
+* Synology: the account to give access to your backup share is XackupServer.
 * New: Support file on the run log page. It makes a zip to send to support, with passwords and keys masked. Server addresses, user names, paths and VM names are included, so look through it before you send it.
 * Testing a location now writes, reads back, renames and deletes a real file, including through a Xen server mount. A location that cannot be written to now fails the test.
 * Error advice is shown for VM errors too, and only where there is something you can do about it. The job page links to the log of the last run.
