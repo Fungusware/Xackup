@@ -7,7 +7,12 @@ Find out what has changed in the Stable and Early Access versions.
 
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
-* New: Xackup Server runs as a service on Windows x64, Linux x64 and ARM64 (systemd), and was tested on Synology DSM 7. Scheduled jobs run on the server, so nobody has to be signed in.
+* New: when a run fails, Xackup checks the Xen server connection, SSH and the backup destination, and the run log page shows what it found.
+* New: Support file on the run log page. It makes a zip to send to support, with passwords and keys masked. Server addresses, user names, paths and VM names are included, so look through it before you send it.
+* Testing a location now writes, reads back, renames and deletes a real file, including through a Xen server mount. A location that cannot be written to now fails the test.
+* Error advice is shown for VM errors too, and only where there is something you can do about it. The job page links to the log of the last run.
+* Synology: install only with the Synology package. A DSM update can remove an install made with the Linux script, and the Linux installer now stops on a Synology.
+* New: Xackup Server runs as a service on Windows x64, Linux x64 and ARM64 (systemd). On a Synology NAS, use the Synology package. Scheduled jobs run on the server, so nobody has to be signed in.
 * New: XenServer 6.5 and older hosts. They predate JSON-RPC, which the current XenServer SDK needs, so adding one failed with "unexpected error encountered while parsing value: <". Xackup now falls back to XML-RPC for such a host by itself: the normal login is tried first, and only if it fails this way is it retried once through the XML-RPC bridge. Current hosts connect exactly as before. Backups, snapshots, exports and the server test were checked on a XenServer 6.5.0 host. A 6.5 host cannot import a VM exported by a newer host, so restoring or replicating to 6.5 from a newer host is refused by the host.
 * Saved servers: the list now shows the saved locations that are mounted through a server ("Used by 2 locations"), not only jobs. Before, it said "Not used by any job" for a server that Remove then refused because locations used it.
 * Testing a saved server or saved location from its edit dialog now shows the result in a pop-up over the editor. It used to appear below the fields, where it was easy to miss.
