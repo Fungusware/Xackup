@@ -110,7 +110,7 @@ The service is `xackup-server`. Data is in `/var/lib/xackup-server`, saved serve
 1. In **Package Center > Settings > General**, set **Trust Level** to **Any publisher**. The packages are not signed.
 2. In **Package Center > Settings > Package Sources**, choose **Add** and enter any name (for example `Fungusware`) and the location `https://www.fungusware.com/synology`.
 3. Open **Package Center > Community**, find **Xackup Server** and choose **Install**. The same source also lists **Metis Dashboard**.
-4. Give the package's user access to the folder that holds your backups: **Control Panel > Shared Folder**, select the share, **Edit > Permissions**, set **System internal user** to show `sc-XackupServer` and give it **Read/Write**.
+4. Give the package's user access to the folder that holds your backups: **Control Panel > Shared Folder**, select the share, **Edit > Permissions**, set **System internal user** to show `XackupServer` and give it **Read/Write**.
 5. Open `http://<nas>:19177` (the **Open** button in Package Center) and sign in as described below.
 
 **Without the package source:** download `XackupServer-x64-<version>.spk` (Intel and AMD models) or `XackupServer-arm64-<version>.spk` (ARM64 models) from the [Releases](https://github.com/Fungusware/Xackup/releases) page, choose **Manual Install** in Package Center and select the file. Then continue with step 4 above. Install a newer `.spk` over the old one to upgrade.
