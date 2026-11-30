@@ -7,6 +7,10 @@ Find out what has changed in the Stable and Early Access versions.
 
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
+* New: easier job lists. A list of groups sits beside the jobs, each job is one line, search covers all groups (press /), and the chosen group is remembered in your browser.
+* New: pin the jobs you use most, and they appear as cards at the top. Job lists show a small chart of each job's recent runs: the colour is the result and the height is how long it took. Schedules use the same layout, and Restore has a search.
+* Pages use more of the width of the screen.
+* Testing a server shows whether the API and SSH steps worked and what to check, and says when SSH is turned off on the host. A backup job that cannot connect by SSH gives the same advice.
 * New: when a run fails, Xackup checks the Xen server connection, SSH and the backup destination, and the run log page shows what it found.
 * Fix: a VM filter that cannot be understood (such as nam=web or name=) selected every VM. The job now fails and says why. Spaces around the parts of a filter are allowed.
 * Fix: before and after tasks that fail or time out now show in the job log, and a task that times out is stopped. The result of the job is not changed.
