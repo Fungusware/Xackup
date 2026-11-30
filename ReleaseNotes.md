@@ -7,6 +7,10 @@ Find out what has changed in the Stable and Early Access versions.
 
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
+* Fix: when a server could not be reached or the sign-in failed, Xackup waited about two minutes before finishing the run or the server test.
+* A failed connection is shown once in the run log, without the technical trace, and the "What went wrong" checks no longer repeat the same message.
+* A run that fails before it reaches any VM is now kept in the job's history, so charts and the share of runs that passed include it. This applies to runs from 3.26.1130.0147 on.
+* The job page shows with an arrow that each recent run can be opened. "Left" is now "Remaining" for running jobs.
 * New: easier job lists. A list of groups sits beside the jobs, each job is one line, search covers all groups (press /), and the chosen group is remembered in your browser.
 * New: pin the jobs you use most, and they appear as cards at the top. Job lists show a small chart of each job's recent runs: the colour is the result and the height is how long it took. Schedules use the same layout, and Restore has a search.
 * Pages use more of the width of the screen.
