@@ -4,17 +4,17 @@
     "description":  "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
     "icon72":  "https://www.fungusware.com/img/synology/xackupserver-72.png",
     "icon256":  "https://www.fungusware.com/img/synology/xackupserver-256.png",
-    "version":  "3.26.1202-0820",
-    "stamp":  "3.26.1202.0820",
-    "changelog":  "New blue app-tile Xackup logo.",
+    "version":  "3.26.1202-0841",
+    "stamp":  "3.26.1202.0841",
+    "changelog":  "Blue app-tile logo in the header.",
     "x64":  {
-                "link":  "https://github.com/Fungusware/Xackup/releases/download/3.26.1202.0820/XackupServer-x64-3.26.1202-0820.spk",
-                "md5":  "3a5c948706cbd5696a667b9f148969d7",
+                "link":  "https://github.com/Fungusware/Xackup/releases/download/3.26.1202.0841/XackupServer-x64-3.26.1202-0841.spk",
+                "md5":  "7d18d295a2ed90e65e6a45dcb71a363c",
                 "size":  57231360
             },
     "arm64":  {
-                  "link":  "https://github.com/Fungusware/Xackup/releases/download/3.26.1202.0820/XackupServer-arm64-3.26.1202-0820.spk",
-                  "md5":  "e41c63907b63d5b9de856be875942a17",
+                  "link":  "https://github.com/Fungusware/Xackup/releases/download/3.26.1202.0841/XackupServer-arm64-3.26.1202-0841.spk",
+                  "md5":  "5f79d09050a56d705b0709e5cfbbd6fa",
                   "size":  55500800
               }
 }
