@@ -1,20 +1,20 @@
 {
-  "package": "XackupServer",
-  "name": "Xackup Server",
-  "description": "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
-  "icon72": "https://www.fungusware.com/img/synology/xackupserver-72.png",
-  "icon256": "https://www.fungusware.com/img/synology/xackupserver-256.png",
-  "version": "3.26.1130-0147",
-  "stamp": "3.26.1130.0147",
-  "changelog": "No more two minute wait when a server cannot be reached, clearer failure logs, and failed runs now stay in job history.",
-  "x64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1130.0147/XackupServer-x64-3.26.1130-0147.spk",
-    "md5": "17c7ded0eb52c7a5e552fe4cdac24bbf",
-    "size": 57303040
-  },
-  "arm64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1130.0147/XackupServer-arm64-3.26.1130-0147.spk",
-    "md5": "c71d39cdc3826fad6bf379e773e9198e",
-    "size": 55562240
-  }
+    "package":  "XackupServer",
+    "name":  "Xackup Server",
+    "description":  "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
+    "icon72":  "https://www.fungusware.com/img/synology/xackupserver-72.png",
+    "icon256":  "https://www.fungusware.com/img/synology/xackupserver-256.png",
+    "version":  "3.26.1202-0806",
+    "stamp":  "3.26.1202.0806",
+    "changelog":  "New Xackup logo.",
+    "x64":  {
+                "link":  "https://github.com/Fungusware/Xackup/releases/download/3.26.1202.0806/XackupServer-x64-3.26.1202-0806.spk",
+                "md5":  "f16ec896dee3a78c6e80f8cadbba2518",
+                "size":  57231360
+            },
+    "arm64":  {
+                  "link":  "https://github.com/Fungusware/Xackup/releases/download/3.26.1202.0806/XackupServer-arm64-3.26.1202-0806.spk",
+                  "md5":  "753fd885429e55897ff063c15a4c37e2",
+                  "size":  55500800
+              }
 }
