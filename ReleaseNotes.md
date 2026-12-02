@@ -7,6 +7,7 @@ Find out what has changed in the Stable and Early Access versions.
 
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
+* New: job backups made by old 2.x versions (backup-xackup-jobs.json) can be imported, with their servers and backup locations. Schedules are not carried over. (3.26.1202.2348)
 * Fix: when a server could not be reached or the sign-in failed, Xackup waited about two minutes before finishing the run or the server test.
 * A failed connection is shown once in the run log, without the technical trace, and the "What went wrong" checks no longer repeat the same message.
 * A run that fails before it reaches any VM is now kept in the job's history, so charts and the share of runs that passed include it. This applies to runs from 3.26.1130.0147 on.
@@ -74,6 +75,7 @@ Xackup Server is the Xackup service with a web page you manage from any browser.
 
 ###### Version 2.12.x.0 (Early Access)
 
+* New: Restore Jobs Database can import job backups made by old 2.x versions (backup-xackup-jobs.json): choose All files. Servers and backup locations come with them; schedules do not. (2.12.23.0)
 * The File menu item Web Portal is now Xackup Server and opens the server's web page. Xackup Server, the whole of Xackup managed from a browser, is coming; see the Xackup Server section of the README for the preview.
 * A short note in the bottom bar says Xackup Server is coming. Click Hide to remove it for good.
 
