@@ -7,6 +7,10 @@ Find out what has changed in the Stable and Early Access versions.
 
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
+* New: Schedules show the days and time each job really runs, in the server's time. (3.26.1203.0921)
+* Fix: the top bar could keep the name of a job you had left. It now shows status only.
+* The licence serial number is hidden until you press Show.
+* Easier to read: better contrast, larger hints, clearer disabled buttons and keyboard focus.
 * New: job backups made by old 2.x versions (backup-xackup-jobs.json) can be imported, with their servers and backup locations. Schedules are not carried over. (3.26.1202.2348)
 * Fix: when a server could not be reached or the sign-in failed, Xackup waited about two minutes before finishing the run or the server test.
 * A failed connection is shown once in the run log, without the technical trace, and the "What went wrong" checks no longer repeat the same message.
