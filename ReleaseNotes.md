@@ -79,6 +79,7 @@ Xackup Server is the Xackup service with a web page you manage from any browser.
 
 ###### Version 2.12.x.0 (Early Access)
 
+* Fix: restoring a differential backup from a share failed when the folder in Path started with a backslash, as it can after using Browse. Xackup looked for the file on the C: drive. (2.12.24.0)
 * New: Restore Jobs Database can import job backups made by old 2.x versions (backup-xackup-jobs.json): choose All files. Servers and backup locations come with them; schedules do not. (2.12.23.0)
 * The File menu item Web Portal is now Xackup Server and opens the server's web page. Xackup Server, the whole of Xackup managed from a browser, is coming; see the Xackup Server section of the README for the preview.
 * A short note in the bottom bar says Xackup Server is coming. Click Hide to remove it for good.
