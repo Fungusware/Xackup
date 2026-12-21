@@ -4,17 +4,17 @@
   "description": "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
   "icon72": "https://www.fungusware.com/img/synology/xackupserver-72.png",
   "icon256": "https://www.fungusware.com/img/synology/xackupserver-256.png",
-  "version": "3.26.1220-0840",
-  "stamp": "3.26.1220.0840",
-  "changelog": "Standard Fungusware fonts in the web UI, Overview layout, neutral dark theme.",
+  "version": "3.26.1221-2236",
+  "stamp": "3.26.1221.2236",
+  "changelog": "Fix: restoring a differential backup from a share failed when the folder was entered with a leading slash or backslash.",
   "x64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1220.0840/XackupServer-x64-3.26.1220-0840.spk",
-    "md5": "5537a33d962fa16177ef193b06ebc86a",
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1221.2236/XackupServer-x64-3.26.1221-2236.spk",
+    "md5": "1f2a6cc56556525949e7ab883c1964b7",
     "size": 58152960
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1220.0840/XackupServer-arm64-3.26.1220-0840.spk",
-    "md5": "69e880276650bc49088ea9d954c06cc5",
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1221.2236/XackupServer-arm64-3.26.1221-2236.spk",
+    "md5": "361282101d24341a93e26d2fc2ca2154",
     "size": 56514560
   }
 }
