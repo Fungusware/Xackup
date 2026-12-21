@@ -7,6 +7,7 @@ Find out what has changed in the Stable and Early Access versions.
 
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
+* Fix: restoring a differential backup from a share failed when the folder was entered with a leading slash or backslash. (3.26.1221.2236)
 * New: Schedules show the days and time each job really runs, in the server's time. (3.26.1203.0921)
 * Fix: the top bar could keep the name of a job you had left. It now shows status only.
 * The licence serial number is hidden until you press Show.
