@@ -4,17 +4,17 @@
   "description": "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
   "icon72": "https://www.fungusware.com/img/synology/xackupserver-72.png",
   "icon256": "https://www.fungusware.com/img/synology/xackupserver-256.png",
-  "version": "3.26.1222-2357",
-  "stamp": "3.26.1222.2357",
-  "changelog": "* Fix: a scheduled or chained job now backs up every VM. After a failed run it only backed up the VMs that had failed, and skipped the rest.\n* Fix: stopping a job after one of its VMs had finished could crash the web page.\n* Fix: a damaged or locked users file no longer resets the sign-in to the default user.\n* Fix: starting a job that is already running no longer interferes with the run in progress.\n* Fix: a chained job that cannot start no longer stops the jobs after it, and no chained jobs start after an abort.\n* Fix: the command line job runner no longer waits forever when it misses the end of a job.\n* Fix: the jobs API reports an error when a job could not be saved, and refuses to change a running job.\n* Pages load faster on repeat visits, and there is a Skip to content link for keyboard users.",
+  "version": "3.26.1223-0218",
+  "stamp": "3.26.1223.0218",
+  "changelog": "* Safer transfers: when a migration, replication or differential backup cannot be confirmed as complete, Xackup no longer removes older copies, shuts down the source VM or starts the new one.\n* Excluded disks: XCP-ng 8.3 and XenServer 8 or later now leave them out of the snapshot, so they are never detached and use no snapshot space.\n* Excluded disks on older servers: they are briefly detached from the VM while the snapshot is taken, then attached again with the same settings. If one cannot be detached, the backup stops and the VM is left as it was. The \"exclude before the snapshot\" option is gone, as this is now always done.\n* Snapshot-only jobs now leave out excluded disks. If you revert a VM to such a snapshot, the excluded disks keep their data but have to be attached again.\n* New job option in the web editor: Force Legacy Disk Exclusion, under More, Advanced, Snapshots. It is off by default and uses the older detach method on newer servers too.\n* Fix: replication jobs that copy the same VM to the same server no longer remove each other's copies. If you delete or recreate a replication job, remove its old copies yourself.\n* Fix: excluding a disk could make a differential replication start a new master on every run.\n",
   "x64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1222.2357/XackupServer-x64-3.26.1222-2357.spk",
-    "md5": "e723ce033c056691d83bfc53d92aa92d",
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1223.0218/XackupServer-x64-3.26.1223-0218.spk",
+    "md5": "f0266c2b547a6f601cc02e23f10ec51f",
     "size": 58163200
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1222.2357/XackupServer-arm64-3.26.1222-2357.spk",
-    "md5": "124cd7bb5558c69975a6886da3dff30d",
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1223.0218/XackupServer-arm64-3.26.1223-0218.spk",
+    "md5": "91a65f0ef242ac91136c766d4d52d85d",
     "size": 56514560
   }
 }
