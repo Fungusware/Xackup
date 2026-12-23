@@ -4,17 +4,17 @@
   "description": "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
   "icon72": "https://www.fungusware.com/img/synology/xackupserver-72.png",
   "icon256": "https://www.fungusware.com/img/synology/xackupserver-256.png",
-  "version": "3.26.1221-2236",
-  "stamp": "3.26.1221.2236",
-  "changelog": "Fix: restoring a differential backup from a share failed when the folder was entered with a leading slash or backslash.",
+  "version": "3.26.1222-2357",
+  "stamp": "3.26.1222.2357",
+  "changelog": "* Fix: a scheduled or chained job now backs up every VM. After a failed run it only backed up the VMs that had failed, and skipped the rest.\n* Fix: stopping a job after one of its VMs had finished could crash the web page.\n* Fix: a damaged or locked users file no longer resets the sign-in to the default user.\n* Fix: starting a job that is already running no longer interferes with the run in progress.\n* Fix: a chained job that cannot start no longer stops the jobs after it, and no chained jobs start after an abort.\n* Fix: the command line job runner no longer waits forever when it misses the end of a job.\n* Fix: the jobs API reports an error when a job could not be saved, and refuses to change a running job.\n* Pages load faster on repeat visits, and there is a Skip to content link for keyboard users.",
   "x64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1221.2236/XackupServer-x64-3.26.1221-2236.spk",
-    "md5": "1f2a6cc56556525949e7ab883c1964b7",
-    "size": 58152960
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1222.2357/XackupServer-x64-3.26.1222-2357.spk",
+    "md5": "e723ce033c056691d83bfc53d92aa92d",
+    "size": 58163200
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1221.2236/XackupServer-arm64-3.26.1221-2236.spk",
-    "md5": "361282101d24341a93e26d2fc2ca2154",
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1222.2357/XackupServer-arm64-3.26.1222-2357.spk",
+    "md5": "124cd7bb5558c69975a6886da3dff30d",
     "size": 56514560
   }
 }
