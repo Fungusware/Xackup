@@ -1,20 +1,20 @@
 {
-    "package":  "XackupServer",
-    "name":  "Xackup Server",
-    "description":  "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
-    "icon72":  "https://www.fungusware.com/img/synology/xackupserver-72.png",
-    "icon256":  "https://www.fungusware.com/img/synology/xackupserver-256.png",
-    "version":  "3.26.1228-0742",
-    "stamp":  "3.26.1228.0742",
-    "changelog":  "Fix: a run that stopped with an error could be shown as Succeeded.",
-    "x64":  {
-                "link":  "https://github.com/Fungusware/Xackup/releases/download/3.26.1228.0742/XackupServer-x64-3.26.1228-0742.spk",
-                "md5":  "7e7000e633ad1ae1bdc14f0434563f93",
-                "size":  58163200
-            },
-    "arm64":  {
-                  "link":  "https://github.com/Fungusware/Xackup/releases/download/3.26.1228.0742/XackupServer-arm64-3.26.1228-0742.spk",
-                  "md5":  "7404596edf8f8fe16b3ec7391fc9b2fe",
-                  "size":  56514560
-              }
+  "package": "XackupServer",
+  "name": "Xackup Server",
+  "description": "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
+  "icon72": "https://www.fungusware.com/img/synology/xackupserver-72.png",
+  "icon256": "https://www.fungusware.com/img/synology/xackupserver-256.png",
+  "version": "3.26.1228-1226",
+  "stamp": "3.26.1228.1226",
+  "changelog": "Fix: restoring from a mounted share or export could fail and hang when the backup was in a sub folder.",
+  "x64": {
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1228.1226/XackupServer-x64-3.26.1228-1226.spk",
+    "md5": "45a1952830b8e72e7948e9d7847b2118",
+    "size": 58163200
+  },
+  "arm64": {
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1228.1226/XackupServer-arm64-3.26.1228-1226.spk",
+    "md5": "bd75680ad9e86e599f8ee6260f78db22",
+    "size": 56514560
+  }
 }
