@@ -10,61 +10,12 @@ Xackup is designed to be an easy to use light weight solution to back-up your Xe
 
 Xackup is a commercial product that can be found here : https://www.xenserver-backup.com/ . This repository serves to manage Downloads, Releases and Release Notes
 
-
-
-# Install
-
-These steps install the Xackup 2.12 desktop app, which is still supported. Install with the Windows Installer or with PowerShell; both are supported and give the same result. For Xackup 3, see [Xackup Server](#xackup-server).
-
-## Windows Installer
-
-1. Download `Install_Xackup_<version>.zip` from the [Releases](https://github.com/Fungusware/Xackup/releases) page and unzip it.
-2. Run `Install_Xackup_<version>.exe`.
-
-To upgrade, run the newer Windows Installer. To remove, uninstall **Xackup v2** in Apps & features.
-
-## PowerShell
-
-Open PowerShell as Administrator and run:
-
-```powershell
-irm https://raw.githubusercontent.com/Fungusware/Xackup/main/desktop/install.ps1 | iex
-```
-
-It downloads the newest release and runs its installer, which asks a few questions. Run the same command again to upgrade. It works whatever the script execution policy is (the installer runs with it bypassed for this one run).
-
-**One particular version** (to go back to an earlier release):
-
-```powershell
-$env:XACKUP_DESKTOP_VERSION = '2.12.15.0'; irm https://raw.githubusercontent.com/Fungusware/Xackup/main/desktop/install.ps1 | iex
-```
-
-**Without internet access to GitHub raw:** download `Xackup-Desktop-win-x86.zip` from the Releases page, unzip it, open PowerShell as Administrator in the folder and run:
-
-```
-.\Install-XackupDesktop.ps1
-```
-
-If PowerShell says running scripts is disabled, run this instead (this one run only):
-
-```
-powershell -ExecutionPolicy Bypass -File .\Install-XackupDesktop.ps1
-```
-
-The installer adds the .NET runtimes Xackup needs if they are missing (internet access is needed for that), installs the Xackup service and the desktop app, and asks whether other computers may connect to this Xackup service (if so, it opens the port in the Windows firewall). A Windows Installer install is removed first; your jobs and settings are kept.
-
-### Upgrade backup
-
-When it finds existing data, the installer asks whether to back it up first (the default is yes). If you say yes, it zips your data folder (`C:\ProgramData\Fungusware\Xackup`) to `C:\ProgramData\Fungusware\Xackup-backups` before it replaces the program files. The newest five backups are kept. Add `-NoBackup` to skip the question and the backup; with `-Unattended` the backup is made without asking. To go back to an earlier version, install it with the one-particular-version command above, then unzip the backup over the data folder.
-
-### Remove
-
-Run `.\Uninstall-XackupDesktop.ps1` (add `-Purge` to delete your data too), or remove **Xackup v2** in Apps & features.
+**Xackup 3 is the current version.** It runs as [Xackup Server](#xackup-server) on Windows, Linux or a Synology NAS, with an optional Windows desktop app. It can back up to S3, Azure Blob, SFTP, FTP/FTPS, SMB and NFS locations (Xackup Server and the Elite edition). The [Xackup 2.12 desktop app](#xackup-212-desktop-app) is still supported.
 
 
 # Xackup Server
 
-Xackup Server runs Xackup as a service on Windows or Linux and gives you the whole of Xackup in a browser. Scheduled jobs run on the server, so nobody has to be signed in. It is Xackup 3, released alongside Xackup 2.12, which is still supported: Xackup 2.12 and the desktop installers above are unchanged.
+Xackup Server runs Xackup as a service on Windows or Linux and gives you the whole of Xackup in a browser. Scheduled jobs run on the server, so nobody has to be signed in. It is Xackup 3.
 
 Requirements: Windows 10 (1607) or Windows Server 2016 and newer, 64-bit; or Linux x64 or ARM64 with systemd. On a Synology NAS (DSM 7), install only with the [Synology package](#synology-dsm-7-package-spk). Xackup Server brings its own .NET runtime.
 
@@ -81,7 +32,7 @@ It downloads the newest Xackup Server release and runs its installer, which asks
 **One particular version:**
 
 ```powershell
-$env:XACKUP_SERVER_VERSION = '3.26.1109.1129'; irm https://raw.githubusercontent.com/Fungusware/Xackup/main/server/install.ps1 | iex
+$env:XACKUP_SERVER_VERSION = '3.26.1230.0858'; irm https://raw.githubusercontent.com/Fungusware/Xackup/main/server/install.ps1 | iex
 ```
 
 **Without internet access to GitHub raw:** download `Xackup-Server-win-x64.zip` from the Releases page, unzip it, open PowerShell as Administrator in the folder and run `.\Install-XackupServer.ps1` (or `powershell -ExecutionPolicy Bypass -File .\Install-XackupServer.ps1`). Options such as `-Port`, `-LocalOnly`, `-Desktop` and `-Unattended` are listed in `README.txt` in the package.
@@ -95,7 +46,7 @@ $env:XACKUP_SERVER_VERSION = '3.26.1109.1129'; irm https://raw.githubusercontent
 curl -fsSL https://raw.githubusercontent.com/Fungusware/Xackup/main/server/install.sh | sudo bash
 ```
 
-Options go after `--`, for example `... | sudo bash -s -- --port 8080 --local-only`. To install one particular version: `sudo XACKUP_SERVER_VERSION=3.26.1109.1129 bash install.sh`.
+Options go after `--`, for example `... | sudo bash -s -- --port 8080 --local-only`. To install one particular version: `sudo XACKUP_SERVER_VERSION=3.26.1230.0858 bash install.sh`.
 
 If `curl` fails with `no common encryption algorithm` (an old curl), use wget for the first step instead: `wget -qO- https://raw.githubusercontent.com/Fungusware/Xackup/main/server/install.sh | sudo bash`. If neither can reach GitHub, download the package on another computer (see below), copy it to the machine, and run `tar -xzf Xackup-Server-linux-x64.tar.gz && sudo ./install-xackup-server.sh`. Or download `Xackup-Server-linux-x64.tar.gz` (or `-linux-arm64`) from the Releases page, unpack it and run `sudo ./install-xackup-server.sh`.
 
@@ -134,3 +85,55 @@ It opens .xva, .xackup, .x2m and .xva.gz backups, including password protected o
 ## License
 
 Only a Xackup Server license lets the web page change jobs, schedules and settings. With any other license, or none, the web page is read only: running jobs, existing schedules, start and stop, and restores still work. A Xackup Server license also unlocks the desktop app. Enter it on the License page.
+
+
+# Xackup 2.12 desktop app
+
+Xackup 2.12 is still supported. Install with the Windows Installer or with PowerShell; both are supported and give the same result.
+
+## Windows Installer
+
+1. On the [Releases](https://github.com/Fungusware/Xackup/releases) page, find the newest **Xackup 2.12** release, download `Install_Xackup_<version>.zip` and unzip it.
+2. Run `Install_Xackup_<version>.exe`.
+
+To upgrade, run the newer Windows Installer. To remove, uninstall **Xackup v2** in Apps & features.
+
+## PowerShell
+
+Open PowerShell as Administrator and run:
+
+```powershell
+irm https://raw.githubusercontent.com/Fungusware/Xackup/main/desktop/install.ps1 | iex
+```
+
+It downloads the newest 2.x release and runs its installer, which asks a few questions. Run the same command again to upgrade. It works whatever the script execution policy is (the installer runs with it bypassed for this one run).
+
+**One particular version** (to go back to an earlier release):
+
+```powershell
+$env:XACKUP_DESKTOP_VERSION = '2.12.15.0'; irm https://raw.githubusercontent.com/Fungusware/Xackup/main/desktop/install.ps1 | iex
+```
+
+**Without internet access to GitHub raw:** download `Xackup-Desktop-win-x86.zip` from the newest Xackup 2.12 release, unzip it, open PowerShell as Administrator in the folder and run:
+
+```
+.\Install-XackupDesktop.ps1
+```
+
+If PowerShell says running scripts is disabled, run this instead (this one run only):
+
+```
+powershell -ExecutionPolicy Bypass -File .\Install-XackupDesktop.ps1
+```
+
+The installer adds the .NET runtimes Xackup needs if they are missing (internet access is needed for that), installs the Xackup service and the desktop app, and asks whether other computers may connect to this Xackup service (if so, it opens the port in the Windows firewall). A Windows Installer install is removed first; your jobs and settings are kept.
+
+### Upgrade backup
+
+When it finds existing data, the installer asks whether to back it up first (the default is yes). If you say yes, it zips your data folder (`C:\ProgramData\Fungusware\Xackup`) to `C:\ProgramData\Fungusware\Xackup-backups` before it replaces the program files. The newest five backups are kept. Add `-NoBackup` to skip the question and the backup; with `-Unattended` the backup is made without asking. To go back to an earlier version, install it with the one-particular-version command above, then unzip the backup over the data folder.
+
+### Remove
+
+Run `.\Uninstall-XackupDesktop.ps1` (add `-Purge` to delete your data too), or remove **Xackup v2** in Apps & features.
+
+
