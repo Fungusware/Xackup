@@ -4,17 +4,17 @@
   "description": "Back up, migrate, restore and replicate XenServer and XCP-ng virtual machines from a web page. Run it on the NAS that stores the backups.",
   "icon72": "https://www.fungusware.com/img/synology/xackupserver-72.png",
   "icon256": "https://www.fungusware.com/img/synology/xackupserver-256.png",
-  "version": "3.26.1228-1226",
-  "stamp": "3.26.1228.1226",
-  "changelog": "Fix: restoring from a mounted share or export could fail and hang when the backup was in a sub folder.",
+  "version": "3.26.1230-0809",
+  "stamp": "3.26.1230.0809",
+  "changelog": "* New: back up to and restore from S3, Azure Blob, SFTP, FTP/FTPS, SMB and NFS directly, using saved locations. Full and differential backups. Nothing needs to be mounted on the Xen server.\n* Shares and NFS exports can still be mounted by the Xen server if you prefer, and you can switch a location between the two.\n* The location editor works in steps, shows what each storage type needs and which way the data goes, and gives fuller test results.\n* The desktop app has the same saved locations.\n* Fixed: a backup that is not on the storage afterwards is reported as failed; compressed restores from FTP and S3; Chrome password pop-ups on storage and job password boxes.\n* Old-format deduplication is no longer offered for new jobs.",
   "x64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1228.1226/XackupServer-x64-3.26.1228-1226.spk",
-    "md5": "45a1952830b8e72e7948e9d7847b2118",
-    "size": 58163200
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1230.0809/XackupServer-x64-3.26.1230-0809.spk",
+    "md5": "a6d212eb072a00ad3c283062f27cfb9c",
+    "size": 60344320
   },
   "arm64": {
-    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1228.1226/XackupServer-arm64-3.26.1228-1226.spk",
-    "md5": "bd75680ad9e86e599f8ee6260f78db22",
-    "size": 56514560
+    "link": "https://github.com/Fungusware/Xackup/releases/download/3.26.1230.0809/XackupServer-arm64-3.26.1230-0809.spk",
+    "md5": "da046ebeacd77f0b6bc796c68d8d5244",
+    "size": 58705920
   }
 }
