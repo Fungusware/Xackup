@@ -7,6 +7,12 @@ Find out what has changed in the Stable and Early Access versions.
 
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
+* New: back up to and restore from S3, Azure Blob, SFTP, FTP/FTPS, SMB and NFS directly, using saved locations. Full and differential backups. Nothing needs to be mounted on the Xen server. (3.26.1230.0809)
+* Shares and NFS exports can still be mounted by the Xen server if you prefer, and you can switch a location between the two.
+* The location editor works in steps, shows what each storage type needs and which way the data goes, and gives fuller test results.
+* The desktop app has the same saved locations.
+* Fixed: a backup that is not on the storage afterwards is reported as failed; compressed restores from FTP and S3; Chrome password pop-ups on storage and job password boxes.
+* Old-format deduplication is no longer offered for new jobs.
 * Fix: restoring from a mounted share or export could fail and hang when the backup was in a sub folder. (3.26.1228.1226)
 * Fix: a run that stopped with an error could be shown as Succeeded. (3.26.1228.0742)
 * Fix: restoring a differential backup from a share failed when the folder was entered with a leading slash or backslash. (3.26.1221.2236)
