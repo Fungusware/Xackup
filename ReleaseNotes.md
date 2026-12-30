@@ -7,6 +7,7 @@ Find out what has changed in the Stable and Early Access versions.
 
 Xackup Server is the Xackup service with a web page you manage from any browser. Install it from the Xackup Server section of the README.
 
+* Cloud and network storage locations (S3, Azure Blob, SFTP, FTP/FTPS, SMB and NFS) are part of the Elite edition and Xackup Server. Restoring from them is not limited. (3.26.1230.0858)
 * New: back up to and restore from S3, Azure Blob, SFTP, FTP/FTPS, SMB and NFS directly, using saved locations. Full and differential backups. Nothing needs to be mounted on the Xen server. (3.26.1230.0809)
 * Shares and NFS exports can still be mounted by the Xen server if you prefer, and you can switch a location between the two.
 * The location editor works in steps, shows what each storage type needs and which way the data goes, and gives fuller test results.
